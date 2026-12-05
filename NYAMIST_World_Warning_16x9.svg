@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#000000"/>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Noto Sans Myanmar, Myanmar Text, sans-serif">
+    <text x="960" y="112" font-size="54" font-weight="700" letter-spacing="2">WELCOME TO NYAMIST WORLD</text>
+    <text x="960" y="166" font-size="30">ညမစ်ကမ္ဘာမှ ကြိုဆိုပါသည်။</text>
+
+    <text x="960" y="252" font-size="29" font-weight="700">A MESSAGE FROM THE CREATOR</text>
+    <text x="960" y="302" font-size="27">NYAMIST World သည် ကျွန်ုပ်၏ ကိုယ်ပိုင်စိတ်ကူး၊ ဖန်တီးမှုနှင့် ကြိုးစားအားထုတ်မှုများဖြင့်</text>
+    <text x="960" y="344" font-size="27">တည်ဆောက်ထားသော ဂိမ်းကမ္ဘာဖြစ်ပါသည်။ ကိုယ်တိုင်ဖန်တီးထားသော မူရင်းလက်ရာများ၏</text>
+    <text x="960" y="386" font-size="27">မူပိုင်ခွင့်ကို ဖန်တီးသူက ပိုင်ဆိုင်ပါသည်။</text>
+
+    <text x="960" y="462" font-size="29" font-weight="700">RESPECT &amp; ACKNOWLEDGEMENT</text>
+    <text x="960" y="512" font-size="27">အသုံးပြုထားသော Third-party Assets များ၏ မူရင်းဖန်တီးသူများ၊ ပိုင်ရှင်များနှင့်</text>
+    <text x="960" y="554" font-size="27">သက်ဆိုင်ရာ License များကို လေးစားအသိအမှတ်ပြုပါသည်။ Godot Engine နှင့်</text>
+    <text x="960" y="596" font-size="27">၎င်း၏ ဖန်တီးသူများနှင့် ပံ့ပိုးသူများအားလုံးကို ကျေးဇူးတင်ပါသည်။</text>
+
+    <text x="960" y="672" font-size="29" font-weight="700">TO OUR PLAYERS</text>
+    <text x="960" y="722" font-size="27">မိမိတို့စိတ်ကြိုက် ပြုပြင်ခြင်း၊ တိုးချဲ့ခြင်းနှင့် ဖန်တီးခြင်းများကို ကြိုဆိုပါသည်။</text>
+    <text x="960" y="764" font-size="27">သို့သော် မူရင်းဖန်တီးသူများနှင့် Asset ပိုင်ရှင်များ၏ မူပိုင်ခွင့်နှင့် License</text>
+    <text x="960" y="806" font-size="27">အခွင့်အရေးများကို မထိခိုက်စေရန် မေတ္တာရပ်ခံအပ်ပါသည်။</text>
+
+    <text x="960" y="878" font-size="29" font-weight="700">PLAYER HEALTH &amp; SAFETY</text>
+    <text x="960" y="922" font-size="25">ပုံမှန်အနားယူပေးပါ။ မူးဝေခြင်း၊ မျက်စိပင်ပန်းခြင်း သို့မဟုတ် မသက်မသာဖြစ်ပါက</text>
+    <text x="960" y="960" font-size="25">ကစားခြင်းကို ခဏရပ်နားပြီး မိမိကျန်းမာရေးကို ဦးစားပေးပါ။</text>
+
+    <text x="960" y="1030" font-size="30" font-weight="700" letter-spacing="3">CONTINUE</text>
+  </g>
+</svg>
