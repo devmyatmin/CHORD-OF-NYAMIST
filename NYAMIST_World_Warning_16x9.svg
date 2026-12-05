@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
   <rect width="1920" height="1080" fill="#000000"/>
+  <text x="64" y="66" fill="#FFFFFF" text-anchor="start" font-family="Noto Sans Myanmar, Myanmar Text, sans-serif" font-size="25" font-weight="700" letter-spacing="1.5">BURMESE OF NYAMIST</text>
   <g fill="#FFFFFF" text-anchor="middle" font-family="Noto Sans Myanmar, Myanmar Text, sans-serif">
     <text x="960" y="112" font-size="54" font-weight="700" letter-spacing="2">WELCOME TO NYAMIST WORLD</text>
     <text x="960" y="166" font-size="30">ညမစ်ကမ္ဘာမှ ကြိုဆိုပါသည်။</text>
